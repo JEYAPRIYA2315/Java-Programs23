@@ -1,0 +1,12 @@
+import java.util.Scanner;
+
+public class P8 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        if ((a / 3) || (a / 5) && a!/8)
+            System.out.println("divisible");
+        else
+            System.out.println("not");
+    }
+}
